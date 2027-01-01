@@ -16,6 +16,12 @@
 			<reason>The word (Souann) is not dialog.</reason>
 		</ignore>
 	</file>
+	<file path="chapter-7-2.xhtml">
+		<ignore code="y-031">
+			<line>32</line>
+			<reason>The text (“the best sources”) is not dialog.</reason>
+		</ignore>
+	</file>
 	<file path="content.opf">
 		<ignore code="s-020">
 			<reason>The "frontmatter" is within the individual volumes, not the front of the book, so no halftitle is needed.</reason>
